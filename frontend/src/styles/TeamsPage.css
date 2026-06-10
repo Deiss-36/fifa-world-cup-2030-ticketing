@@ -1,0 +1,42 @@
+.teams-page {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+  background: var(--bg);
+}
+
+.teams-page__decor {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.teams-page__content {
+  position: relative;
+  z-index: 1;
+  padding: 2rem 1rem;
+}
+
+.teams-page__decor-circle {
+  position: absolute;
+  border-radius: 999px;
+  filter: blur(60px);
+  opacity: 0.06;
+}
+
+.teams-page__decor-circle--top {
+  top: -2rem;
+  right: -8rem;
+  width: 32rem;
+  height: 32rem;
+  background: var(--primary);
+}
+
+.teams-page__decor-circle--bottom {
+  bottom: -3rem;
+  left: -6rem;
+  width: 28rem;
+  height: 28rem;
+  background: var(--vip);
+}
